@@ -62,12 +62,7 @@ I care about writing clean, maintainable code — and I care even more about the
 
 ## 📌 Featured Repositories
 
-### [🍕 IonicFoodAppUser](https://github.com/Bhanu021/IonicFoodAppUser)
-A full-featured food delivery mobile app built with **Ionic 4** and **Angular**.
-Includes product browsing, cart management, real-time order tracking, and user authentication.
-> `Ionic 4` · `Angular` · `Node.js` · `REST APIs`
-
-### [⚛️ React-March-2026_App](https://github.com/Bhanu021/React-March-2026_App)
+### [⚛️ React Hooks Playground](https://github.com/Bhanu021/react-hooks-playground)
 A React JS application demonstrating modern patterns including hooks, context API, and component architecture best practices.
 > `React JS` · `JavaScript` · `Hooks` · `Component Design`
 
