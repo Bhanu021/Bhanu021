@@ -62,10 +62,27 @@ I care about writing clean, maintainable code — and I care even more about the
 
 ## 📌 Featured Repositories
 
-### [⚛️ React Hooks Playground](https://github.com/Bhanu021/react-hooks-playground)
-A React JS application demonstrating modern patterns including hooks, context API, and component architecture best practices.
+### [⚛️ AI Based Exam Portal](https://github.com/Bhanu021/AI-Based-Exam-Portal)
+A full-stack online examination platform with real-time AI-based proctoring, built with React, Node.js, and PostgreSQL.
 > `React JS` · `JavaScript` · `Hooks` · `Component Design`
+ Integrate real TensorFlow.js face-api models
+ Audio monitoring (detect voices/noise)
+ Screen recording capability
+ AI-powered essay grading via LLM API
+ Email notifications for exam invitations
+ Bulk question import via CSV/Excel
+ Live exam monitoring dashboard for instructors
+ Mobile app with React Native
+ Plagiarism detection between student answers
+ Adaptive question difficulty
 
+
+### [⚛️ Investment-Tracker-Portal](https://github.com/Bhanu021/Investment-Tracker-Portal)
+A full-stack investment tracking application built with Node.js, React, and PostgreSQL.
+
+
+### [⚛️ SRG Real Estate — Plot Inventory System](https://github.com/Bhanu021/SRG-Real-Estate-)
+A full-stack web application for managing real estate plot inventory across multiple projects in Jaipur.
 ---
 
 ## 📫 Let's Connect
