@@ -2,7 +2,7 @@
 
 ### Senior Full Stack Engineer · React Native · React JS · Node.js · Cloud
 
-I'm a software engineer based in **Jaipur, India** with **6+ years** of experience building scalable web and mobile applications for Fortune 500 companies including U.S. Bank, Allstate Insurance, and Travelers Insurance.
+I'm a software engineer based in **Jaipur, India** with **7+ years** of experience building scalable web and mobile applications for Fortune 500 companies including U.S. Bank, Allstate Insurance, and Travelers Insurance.
 
 I care about writing clean, maintainable code — and I care even more about the **impact it has on real users**.
 
